@@ -1,0 +1,6 @@
+{
+  "name": "Yasmins Bakery",
+  "description": "Premium local bakery in Middlesbrough offering custom cakes, fresh bakes, and catering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
